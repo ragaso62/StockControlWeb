@@ -39,7 +39,7 @@
         <!--Area do formulario-->
         <section class="secao-formulario">
             <div class="container">
-                <form class="formulario" action="#" method="post">
+                <form class="formulario" id="formCadastro" action="#" method="post" novalidate>
                     <h2>Dados do interessado</h2>
                     <!--CAMPO NOME-->
                         <div class="grupo-campo">
@@ -47,6 +47,7 @@
                                 Nome completo:
                             </label>
                             <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo" required minlength="3" autocomplete="name">
+                            <small class="mensagem-erro" id="erroNome"></small>
                         </div>
                        <!--CAMPO E-MAIL-->
                        <div class="grupo-campo">
@@ -54,6 +55,7 @@
                                 E-mail:
                             </label>
                             <input type="email" name="email" id="email" placeholder="exemplo@email.com" required autocomplete="email">
+                            <small class="mensagem-erro" id="erroEmail"></small>
                        </div> 
                        <!--COMAPO TELEFONE-->
                        <div class="grupo-campo">
@@ -61,6 +63,7 @@
                                 Telefone:
                             </label>
                             <input type="tel" name="telefone" id="telefone" placeholder="(34) 99999-9999" autocomplete="tel">
+                            <small class="mensagem-erro" id="erroTelefone"></small>
                        </div>
                        <!--CAMPO EMPRESA-->
                        <div class="grupo-campo">
@@ -68,6 +71,7 @@
                             Nome empresa:
                         </label>
                         <input type="text" name="empresa" id="emrpesa" placeholder="Digite o nome da empresa" required autocapitalize="organization">
+                        <small class="mensagem-erro" id="erroEmpresa"></small>
                        </div>
                        <!--CAMPO DE SELEÇÃO-->
                        <div class="grupo-campo">
@@ -83,6 +87,7 @@
                                 <option value="servicos">Prestação de serviçoes</option>
                                 <option value="outros">Outros</option>
                             </select>
+                            <small class="mensagem-erro" id="erroSegmento"></small>
                        </div>
                        <!--CAMPO DE TEXTO-->
                        <div class="grupo-campo">
@@ -90,6 +95,7 @@
                             Conte-nos um pouco da sua necessidade:
                         </label>
                         <textarea name="mensagem" id="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+                        <small class="mensagem-erro" id="erroMensagem"></small>
                        </div>
                        <!--CAMPO DE AUTORIZAÇÃO-->
                        <div class="grupo-checkbox">
