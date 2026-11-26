@@ -39,7 +39,7 @@
         <!--Area do formulario-->
         <section class="secao-formulario">
             <div class="container">
-                <form class="formulario" id="formCadastro" action="#" method="post" novalidate>
+                <form class="formulario" id="formCadastro" action="#" novalidate>
                     <h2>Dados do interessado</h2>
                     <!--CAMPO NOME-->
                         <div class="grupo-campo">
@@ -70,13 +70,11 @@
                         <label for="empresa">
                             Nome empresa:
                         </label>
-                        <input type="text" name="empresa" id="emrpesa" placeholder="Digite o nome da empresa" required autocapitalize="organization">
+                        <input type="text" name="empresa" id="empresa" placeholder="Digite o nome da empresa" required autocapitalize="organization">
                         <small class="mensagem-erro" id="erroEmpresa"></small>
                        </div>
                        <!--CAMPO DE SELEÇÃO-->
                        <div class="grupo-campo">
-                        
-                       </select>
                         <label for="segmento">
                             Segmento da empresas
                         </label> 
@@ -99,11 +97,13 @@
                        </div>
                        <!--CAMPO DE AUTORIZAÇÃO-->
                        <div class="grupo-checkbox">
-                        <input type="checkbox" name="autautorizacao" id="autautorizacao" required>
-                        <label for="autautorizacao">
+                        <input type="checkbox" name="autorizacao" id="autautorizacao" required>
+                        <label for="autorizacao">
                             Autorizo o contato para apresentação da solução.
                         </label>
-                       </div>
+                        <small class="mensagem-erro" id="erroAutorizacao"></small>
+                       </div> 
+                       <div id="mensagemResultado" role="status" aria-live="polite"></div>
                        <!--BOTÕES-->
                        <div class="acoes-formulario">
                         <button type="submit" class="botao botao-principal">
@@ -128,5 +128,6 @@
             </p>
         </div>
     </footer>
+    <script src="js/validacao.js"></script>
 </body>
 </html>
